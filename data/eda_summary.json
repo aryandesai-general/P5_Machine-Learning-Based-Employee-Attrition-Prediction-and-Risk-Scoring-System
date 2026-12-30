@@ -1,0 +1,636 @@
+{
+  "audit": {
+    "rows": 1470,
+    "raw_columns": 31,
+    "feature_columns": 30,
+    "null_cells": 0,
+    "duplicate_rows": 0,
+    "constant_columns": [],
+    "stayed_count": 1233,
+    "attrition_count": 237,
+    "attrition_rate": 0.16122448979591836,
+    "consistency_violations": {
+      "years_at_company_gt_total_working": 0,
+      "years_in_role_gt_at_company": 0,
+      "years_since_promo_gt_at_company": 0,
+      "years_with_mgr_gt_at_company": 0
+    },
+    "numeric_ranges": {
+      "Age": {
+        "min": 18.0,
+        "median": 36.0,
+        "mean": 36.923809523809524,
+        "max": 60.0
+      },
+      "MonthlyIncome": {
+        "min": 1009.0,
+        "median": 4919.0,
+        "mean": 6502.931292517007,
+        "max": 19999.0
+      },
+      "DistanceFromHome": {
+        "min": 1.0,
+        "median": 7.0,
+        "mean": 9.19251700680272,
+        "max": 29.0
+      },
+      "TotalWorkingYears": {
+        "min": 0.0,
+        "median": 10.0,
+        "mean": 11.279591836734694,
+        "max": 40.0
+      },
+      "YearsAtCompany": {
+        "min": 0.0,
+        "median": 5.0,
+        "mean": 7.0081632653061225,
+        "max": 40.0
+      },
+      "YearsSinceLastPromotion": {
+        "min": 0.0,
+        "median": 1.0,
+        "mean": 2.1877551020408164,
+        "max": 15.0
+      }
+    }
+  },
+  "by_department": [
+    {
+      "Department": "Sales",
+      "count": 446,
+      "attrition_count": 92,
+      "attrition_rate": 0.2062780269058296,
+      "ci_low": 0.17131022788033917,
+      "ci_high": 0.24626235271981256
+    },
+    {
+      "Department": "Human Resources",
+      "count": 63,
+      "attrition_count": 12,
+      "attrition_rate": 0.19047619047619047,
+      "ci_low": 0.11246191872292466,
+      "ci_high": 0.3040678714987455
+    },
+    {
+      "Department": "Research & Development",
+      "count": 961,
+      "attrition_count": 133,
+      "attrition_rate": 0.1383975026014568,
+      "ci_low": 0.11800066869851031,
+      "ci_high": 0.16167373413085792
+    }
+  ],
+  "by_job_role": [
+    {
+      "JobRole": "Sales Representative",
+      "count": 83,
+      "attrition_count": 33,
+      "attrition_rate": 0.39759036144578314,
+      "ci_low": 0.2990893171041682,
+      "ci_high": 0.505151649930935
+    },
+    {
+      "JobRole": "Laboratory Technician",
+      "count": 259,
+      "attrition_count": 62,
+      "attrition_rate": 0.23938223938223938,
+      "ci_low": 0.19146494664001987,
+      "ci_high": 0.2949174505445329
+    },
+    {
+      "JobRole": "Human Resources",
+      "count": 52,
+      "attrition_count": 12,
+      "attrition_rate": 0.23076923076923078,
+      "ci_low": 0.13724260925492748,
+      "ci_high": 0.3613378255809984
+    },
+    {
+      "JobRole": "Sales Executive",
+      "count": 326,
+      "attrition_count": 57,
+      "attrition_rate": 0.17484662576687116,
+      "ci_low": 0.13746766200440239,
+      "ci_high": 0.2197993087457912
+    },
+    {
+      "JobRole": "Research Scientist",
+      "count": 292,
+      "attrition_count": 47,
+      "attrition_rate": 0.16095890410958905,
+      "ci_low": 0.12325428908880555,
+      "ci_high": 0.2074683189280601
+    },
+    {
+      "JobRole": "Manufacturing Director",
+      "count": 145,
+      "attrition_count": 10,
+      "attrition_rate": 0.06896551724137931,
+      "ci_low": 0.03788895327564535,
+      "ci_high": 0.122291274797874
+    },
+    {
+      "JobRole": "Healthcare Representative",
+      "count": 131,
+      "attrition_count": 9,
+      "attrition_rate": 0.06870229007633588,
+      "ci_low": 0.036562545650761696,
+      "ci_high": 0.1254162627344092
+    },
+    {
+      "JobRole": "Manager",
+      "count": 102,
+      "attrition_count": 5,
+      "attrition_rate": 0.049019607843137254,
+      "ci_low": 0.0211175965489143,
+      "ci_high": 0.10965780068122896
+    },
+    {
+      "JobRole": "Research Director",
+      "count": 80,
+      "attrition_count": 2,
+      "attrition_rate": 0.025,
+      "ci_low": 0.006882893202970648,
+      "ci_high": 0.0866443298557801
+    }
+  ],
+  "by_overtime": [
+    {
+      "OverTime": "Yes",
+      "count": 416,
+      "attrition_count": 127,
+      "attrition_rate": 0.30528846153846156,
+      "ci_low": 0.2629822980581697,
+      "ci_high": 0.3511577622039899
+    },
+    {
+      "OverTime": "No",
+      "count": 1054,
+      "attrition_count": 110,
+      "attrition_rate": 0.10436432637571158,
+      "ci_low": 0.08732129555122461,
+      "ci_high": 0.12428078995432715
+    }
+  ],
+  "by_business_travel": [
+    {
+      "BusinessTravel": "Travel_Frequently",
+      "count": 277,
+      "attrition_count": 69,
+      "attrition_rate": 0.2490974729241877,
+      "ci_low": 0.20183136282480177,
+      "ci_high": 0.3032274679344208
+    },
+    {
+      "BusinessTravel": "Travel_Rarely",
+      "count": 1043,
+      "attrition_count": 156,
+      "attrition_rate": 0.14956855225311602,
+      "ci_low": 0.12921158908542602,
+      "ci_high": 0.1724973814176159
+    },
+    {
+      "BusinessTravel": "Non-Travel",
+      "count": 150,
+      "attrition_count": 12,
+      "attrition_rate": 0.08,
+      "ci_low": 0.04635364151865292,
+      "ci_high": 0.13462136375053144
+    }
+  ],
+  "by_marital_status": [
+    {
+      "MaritalStatus": "Single",
+      "count": 470,
+      "attrition_count": 120,
+      "attrition_rate": 0.2553191489361702,
+      "ci_low": 0.21799198232176076,
+      "ci_high": 0.29661359783910457
+    },
+    {
+      "MaritalStatus": "Married",
+      "count": 673,
+      "attrition_count": 84,
+      "attrition_rate": 0.12481426448736999,
+      "ci_low": 0.1019534860490296,
+      "ci_high": 0.1519338262324978
+    },
+    {
+      "MaritalStatus": "Divorced",
+      "count": 327,
+      "attrition_count": 33,
+      "attrition_rate": 0.10091743119266056,
+      "ci_low": 0.07276420313836598,
+      "ci_high": 0.13833829613620663
+    }
+  ],
+  "by_stock_option": [
+    {
+      "StockOptionLevel": "0",
+      "count": 631,
+      "attrition_count": 154,
+      "attrition_rate": 0.24405705229793978,
+      "ci_low": 0.21215765870605255,
+      "ci_high": 0.27905389417517046
+    },
+    {
+      "StockOptionLevel": "3",
+      "count": 85,
+      "attrition_count": 15,
+      "attrition_rate": 0.17647058823529413,
+      "ci_low": 0.10996363561495573,
+      "ci_high": 0.2709560303823717
+    },
+    {
+      "StockOptionLevel": "1",
+      "count": 596,
+      "attrition_count": 56,
+      "attrition_rate": 0.09395973154362416,
+      "ci_low": 0.07306638160144341,
+      "ci_high": 0.12005374558756723
+    },
+    {
+      "StockOptionLevel": "2",
+      "count": 158,
+      "attrition_count": 12,
+      "attrition_rate": 0.0759493670886076,
+      "ci_low": 0.04397745222183943,
+      "ci_high": 0.12805176095733722
+    }
+  ],
+  "overtime_travel": [
+    {
+      "OverTime": "No",
+      "BusinessTravel": "Non-Travel",
+      "count": 115,
+      "attrition_count": 5,
+      "attrition_rate": 0.043478260869565216
+    },
+    {
+      "OverTime": "No",
+      "BusinessTravel": "Travel_Frequently",
+      "count": 191,
+      "attrition_count": 33,
+      "attrition_rate": 0.17277486910994763
+    },
+    {
+      "OverTime": "No",
+      "BusinessTravel": "Travel_Rarely",
+      "count": 748,
+      "attrition_count": 72,
+      "attrition_rate": 0.0962566844919786
+    },
+    {
+      "OverTime": "Yes",
+      "BusinessTravel": "Non-Travel",
+      "count": 35,
+      "attrition_count": 7,
+      "attrition_rate": 0.2
+    },
+    {
+      "OverTime": "Yes",
+      "BusinessTravel": "Travel_Frequently",
+      "count": 86,
+      "attrition_count": 36,
+      "attrition_rate": 0.4186046511627907
+    },
+    {
+      "OverTime": "Yes",
+      "BusinessTravel": "Travel_Rarely",
+      "count": 295,
+      "attrition_count": 84,
+      "attrition_rate": 0.2847457627118644
+    }
+  ],
+  "statistical_tests": {
+    "categorical_tests": [
+      {
+        "variable": "OverTime",
+        "chi2": 87.56429365828768,
+        "dof": 1,
+        "p_value": 8.15842372153832e-21,
+        "cramers_v": 0.24406463632881792,
+        "p_holm": 7.342581349384488e-20
+      },
+      {
+        "variable": "JobRole",
+        "chi2": 86.19025367670434,
+        "dof": 8,
+        "p_value": 2.7524816380506575e-15,
+        "cramers_v": 0.24214215996065436,
+        "p_holm": 2.201985310440526e-14
+      },
+      {
+        "variable": "WorkloadStressFlag",
+        "chi2": 60.75202839606321,
+        "dof": 1,
+        "p_value": 6.4736380773887674e-15,
+        "cramers_v": 0.20329267196215506,
+        "p_holm": 4.531546654172137e-14
+      },
+      {
+        "variable": "MaritalStatus",
+        "chi2": 46.163676540848705,
+        "dof": 2,
+        "p_value": 9.45551106034083e-11,
+        "cramers_v": 0.1772113472450737,
+        "p_holm": 5.673306636204498e-10
+      },
+      {
+        "variable": "BusinessTravel",
+        "chi2": 24.182413685655174,
+        "dof": 2,
+        "p_value": 5.608614476449931e-06,
+        "cramers_v": 0.12825997643406717,
+        "p_holm": 2.8043072382249655e-05
+      },
+      {
+        "variable": "EducationField",
+        "chi2": 16.024674119585427,
+        "dof": 5,
+        "p_value": 0.006773980139025207,
+        "cramers_v": 0.10440851908182988,
+        "p_holm": 0.02032194041707562
+      },
+      {
+        "variable": "Department",
+        "chi2": 10.79600732241067,
+        "dof": 2,
+        "p_value": 0.004525606574479633,
+        "cramers_v": 0.0856984402909795,
+        "p_holm": 0.01810242629791853
+      },
+      {
+        "variable": "PromotionDelayFlag",
+        "chi2": 1.981637810821966,
+        "dof": 1,
+        "p_value": 0.15921797309689714,
+        "cramers_v": 0.036715840348982204,
+        "p_holm": 0.3184359461937943
+      },
+      {
+        "variable": "Gender",
+        "chi2": 1.1169671241970975,
+        "dof": 1,
+        "p_value": 0.29057244902890855,
+        "cramers_v": 0.027565224125453088,
+        "p_holm": 0.3184359461937943
+      }
+    ],
+    "numeric_tests": [
+      {
+        "variable": "EngagementComposite",
+        "mean_left": 2.5126582278481013,
+        "mean_stayed": 2.7635847526358477,
+        "welch_t": -6.473528338862469,
+        "welch_p": 3.778048973233628e-10,
+        "mann_whitney_u": 108547.5,
+        "mann_whitney_p": 2.2152927565247783e-10,
+        "cohens_d": -0.5062364327969131,
+        "p_holm": 6.80048815182053e-09
+      },
+      {
+        "variable": "TotalWorkingYears",
+        "mean_left": 8.244725738396625,
+        "mean_stayed": 11.862935928629359,
+        "welch_t": -7.019178520252026,
+        "welch_p": 1.1598167528069107e-11,
+        "mann_whitney_u": 100567.0,
+        "mann_whitney_p": 2.3995693647989518e-14,
+        "cohens_d": -0.47181508207183365,
+        "p_holm": 2.4356151808945125e-10
+      },
+      {
+        "variable": "JobLevel",
+        "mean_left": 1.6371308016877637,
+        "mean_stayed": 2.145985401459854,
+        "welch_t": -7.385891172768689,
+        "welch_p": 9.844802935642978e-13,
+        "mann_whitney_u": 104729.5,
+        "mann_whitney_p": 2.9569874351771187e-13,
+        "cohens_d": -0.46625332551805526,
+        "p_holm": 2.165856645841455e-11
+      },
+      {
+        "variable": "YearsInCurrentRole",
+        "mean_left": 2.9029535864978904,
+        "mean_stayed": 4.484184914841849,
+        "welch_t": -6.847079159882748,
+        "welch_p": 3.1873903722051346e-11,
+        "mann_whitney_u": 105214.0,
+        "mann_whitney_p": 4.429559530312776e-12,
+        "cohens_d": -0.44201100022171497,
+        "p_holm": 6.374780744410269e-10
+      },
+      {
+        "variable": "MonthlyIncome",
+        "mean_left": 4787.0928270042195,
+        "mean_stayed": 6832.739659367397,
+        "welch_t": -7.482621586644742,
+        "welch_p": 4.433588628286069e-13,
+        "mann_whitney_u": 100620.5,
+        "mann_whitney_p": 2.9508309172888725e-14,
+        "cohens_d": -0.44001780335915724,
+        "p_holm": 1.0197253845057958e-11
+      },
+      {
+        "variable": "Age",
+        "mean_left": 33.607594936708864,
+        "mean_stayed": 37.561232765612324,
+        "welch_t": -5.82801185398895,
+        "welch_p": 1.37976006494398e-08,
+        "mann_whitney_u": 106859.0,
+        "mann_whitney_p": 5.304342075341702e-11,
+        "cohens_d": -0.4382253767967076,
+        "p_holm": 2.345592110404766e-07
+      },
+      {
+        "variable": "YearsWithCurrManager",
+        "mean_left": 2.852320675105485,
+        "mean_stayed": 4.367396593673966,
+        "welch_t": -6.6333988161585,
+        "welch_p": 1.185021900003063e-10,
+        "mann_whitney_u": 106361.5,
+        "mann_whitney_p": 1.806754258314441e-11,
+        "cohens_d": -0.429743009361075,
+        "p_holm": 2.25154161000582e-09
+      },
+      {
+        "variable": "StockOptionLevel",
+        "mean_left": 0.5274261603375527,
+        "mean_stayed": 0.8450932684509327,
+        "welch_t": -5.244220548355719,
+        "welch_p": 2.811541457772157e-07,
+        "mann_whitney_u": 109611.0,
+        "mann_whitney_p": 4.0133750819833e-11,
+        "cohens_d": -0.3762433806089093,
+        "p_holm": 4.2173121866582354e-06
+      },
+      {
+        "variable": "YearsAtCompany",
+        "mean_left": 5.1308016877637135,
+        "mean_stayed": 7.369018653690187,
+        "welch_t": -5.282596058921782,
+        "welch_p": 2.2859051752725086e-07,
+        "mann_whitney_u": 102582.0,
+        "mann_whitney_p": 2.9161913699564144e-13,
+        "cohens_d": -0.36855125707708747,
+        "p_holm": 3.6574482804360137e-06
+      },
+      {
+        "variable": "JobInvolvement",
+        "mean_left": 2.518987341772152,
+        "mean_stayed": 2.770478507704785,
+        "welch_t": -4.660209842125989,
+        "welch_p": 4.681194598626319e-06,
+        "mann_whitney_u": 121957.0,
+        "mann_whitney_p": 4.651927394730665e-06,
+        "cohens_d": -0.3563401090328338,
+        "p_holm": 6.553672438076847e-05
+      },
+      {
+        "variable": "JobSatisfaction",
+        "mean_left": 2.4683544303797467,
+        "mean_stayed": 2.778588807785888,
+        "welch_t": -3.9261129248238826,
+        "welch_p": 0.00010520491073974419,
+        "mann_whitney_u": 123362.5,
+        "mann_whitney_p": 7.957917840891011e-05,
+        "cohens_d": -0.2827254843119071,
+        "p_holm": 0.0013676638396166744
+      },
+      {
+        "variable": "EnvironmentSatisfaction",
+        "mean_left": 2.4641350210970465,
+        "mean_stayed": 2.7712895377128954,
+        "welch_t": -3.7512571857971873,
+        "welch_p": 0.00020920533458833923,
+        "mann_whitney_u": 124787.0,
+        "mann_whitney_p": 0.00021730490274301747,
+        "cohens_d": -0.2824157692567247,
+        "p_holm": 0.002510464015060071
+      },
+      {
+        "variable": "IncomeToExperience",
+        "mean_left": 651.0070616009535,
+        "mean_stayed": 575.382921594863,
+        "welch_t": 3.099913270882191,
+        "welch_p": 0.002126749283872876,
+        "mann_whitney_u": 159268.0,
+        "mann_whitney_p": 0.02792827468882233,
+        "cohens_d": 0.2668604598479766,
+        "p_holm": 0.023394242122601636
+      },
+      {
+        "variable": "DistanceFromHome",
+        "mean_left": 10.632911392405063,
+        "mean_stayed": 8.915652879156529,
+        "welch_t": 2.888183062817627,
+        "welch_p": 0.0041365119715114085,
+        "mann_whitney_u": 164225.5,
+        "mann_whitney_p": 0.0023870470273627984,
+        "cohens_d": 0.21240143819754076,
+        "p_holm": 0.041365119715114085
+      },
+      {
+        "variable": "WorkLifeBalance",
+        "mean_left": 2.6582278481012658,
+        "mean_stayed": 2.781021897810219,
+        "welch_t": -2.174192754894939,
+        "welch_p": 0.030465673913461604,
+        "mann_whitney_u": 135709.5,
+        "mann_whitney_p": 0.046472995919787874,
+        "cohens_d": -0.17410919420670248,
+        "p_holm": 0.2403163056823455
+      },
+      {
+        "variable": "TrainingTimesLastYear",
+        "mean_left": 2.6244725738396624,
+        "mean_stayed": 2.8329278183292783,
+        "welch_t": -2.3305222667832277,
+        "welch_p": 0.020363792126986923,
+        "mann_whitney_u": 134785.5,
+        "mann_whitney_p": 0.0472957073041035,
+        "cohens_d": -0.16191624122733658,
+        "p_holm": 0.1832741291428823
+      },
+      {
+        "variable": "DailyRate",
+        "mean_left": 750.3628691983122,
+        "mean_stayed": 812.5044606650446,
+        "welch_t": -2.178881682441792,
+        "welch_p": 0.030039538210293187,
+        "mann_whitney_u": 133042.0,
+        "mann_whitney_p": 0.02900457554652826,
+        "cohens_d": -0.15419816715130605,
+        "p_holm": 0.2403163056823455
+      },
+      {
+        "variable": "NumCompaniesWorked",
+        "mean_left": 2.940928270042194,
+        "mean_stayed": 2.6455798864557987,
+        "welch_t": 1.574651071928319,
+        "welch_p": 0.11633402601697646,
+        "mann_whitney_u": 152929.5,
+        "mann_whitney_p": 0.24236505088116522,
+        "cohens_d": 0.11830521688543076,
+        "p_holm": 0.6980041561018587
+      },
+      {
+        "variable": "YearsSinceLastPromotion",
+        "mean_left": 1.9451476793248945,
+        "mean_stayed": 2.234387672343877,
+        "welch_t": -1.2879266009446948,
+        "welch_p": 0.19865128276906294,
+        "mann_whitney_u": 134374.0,
+        "mann_whitney_p": 0.0411791057847264,
+        "cohens_d": -0.08977673651068956,
+        "p_holm": 0.9932564138453147
+      },
+      {
+        "variable": "MonthlyRate",
+        "mean_left": 14559.308016877638,
+        "mean_stayed": 14265.779399837795,
+        "welch_t": 0.5755021579649623,
+        "welch_p": 0.5653438280020341,
+        "mann_whitney_u": 149610.5,
+        "mann_whitney_p": 0.5587480971526364,
+        "cohens_d": 0.04122945822911853,
+        "p_holm": 1.0
+      },
+      {
+        "variable": "PercentSalaryHike",
+        "mean_left": 15.09704641350211,
+        "mean_stayed": 15.231143552311435,
+        "welch_t": -0.5042445352368612,
+        "welch_p": 0.6144300580581376,
+        "mann_whitney_u": 140726.5,
+        "mann_whitney_p": 0.36551461755468617,
+        "cohens_d": -0.036630040395951545,
+        "p_holm": 1.0
+      },
+      {
+        "variable": "PromotionDelayRatio",
+        "mean_left": 0.24285261508398637,
+        "mean_stayed": 0.2352283253119981,
+        "welch_t": 0.3794870538646696,
+        "welch_p": 0.7045786602376383,
+        "mann_whitney_u": 142369.5,
+        "mann_whitney_p": 0.5185888557519727,
+        "cohens_d": 0.028297268130141898,
+        "p_holm": 1.0
+      },
+      {
+        "variable": "HourlyRate",
+        "mean_left": 65.57383966244726,
+        "mean_stayed": 65.9521492295215,
+        "welch_t": -0.264768586360621,
+        "welch_p": 0.7913500922193029,
+        "mann_whitney_u": 144575.5,
+        "mann_whitney_p": 0.7976302912394753,
+        "cohens_d": -0.0186030639803468,
+        "p_holm": 1.0
+      }
+    ]
+  }
+}
